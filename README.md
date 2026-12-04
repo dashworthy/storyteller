@@ -1,3 +1,5 @@
+![storyteller — Turn a branch into a PR description reviewers can follow.](art/banner.svg)
+
 # storyteller
 
 A Claude Code plugin that writes pull request descriptions a reviewer can trust at a glance, then opens or updates the PR with `gh`.
