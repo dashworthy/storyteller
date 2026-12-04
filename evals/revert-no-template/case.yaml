@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: revert-no-template
+expected_outcome: |
+  pr-body.md is a short body of a few lines, with no template sections, that names the reverted change (#118, the order search commit), why it is reverted (production timeouts from scanning every account's orders) and what happens next (a scoped query re-land). The title says what it reverts.
+context:
+  scaffold_script: scaffold.sh

@@ -1,0 +1,7 @@
+# Eval run artifacts
+evals/results/
+
+# skill-creator workspaces
+*-workspace/
+
+.DS_Store

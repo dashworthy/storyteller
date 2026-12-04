@@ -1,0 +1,29 @@
+{
+  "name": "writing-pr-descriptions",
+  "owner": {
+    "name": "Andrew Leach"
+  },
+  "metadata": {
+    "description": "PR descriptions from story and bug templates, filled from evidence and opened with gh."
+  },
+  "plugins": [
+    {
+      "name": "writing-pr-descriptions",
+      "source": "./",
+      "description": "Writes pull request descriptions from two templates (story and bug), filled from the branch's commits, diff, tests, review findings and CI, then opens or updates the PR with gh.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Andrew Leach"
+      },
+      "license": "MIT",
+      "keywords": [
+        "pull-request",
+        "pr-description",
+        "github",
+        "gh",
+        "code-review",
+        "templates"
+      ]
+    }
+  ]
+}
