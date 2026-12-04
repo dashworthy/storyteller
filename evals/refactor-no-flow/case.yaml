@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: refactor-no-flow
+expected_outcome: |
+  pr-body.md follows the story template without a Flow section or flow diagram, says there is no behavior change, shows the move (a file tree, call tree or diff) naming shop/pricing.py and tax_for, says in one line that no review ran, and has real Checks. No Breaking changes section, comments or placeholders remain.
+context:
+  scaffold_script: scaffold.sh

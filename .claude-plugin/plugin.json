@@ -1,0 +1,11 @@
+{
+  "name": "writing-pr-descriptions",
+  "version": "0.1.0",
+  "description": "Writes pull request descriptions from two templates (story and bug), filled from the branch's commits, diff, tests, review findings and CI, then opens or updates the PR with gh.",
+  "author": {
+    "name": "Andrew Leach",
+    "email": "andrew@leachcreative.com"
+  },
+  "license": "MIT",
+  "keywords": ["pull-request", "pr-description", "github", "gh", "code-review", "templates"]
+}

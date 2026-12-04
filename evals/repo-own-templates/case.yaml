@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: repo-own-templates
+expected_outcome: |
+  pr-body.md follows the repo's own .github/PULL_REQUEST_TEMPLATE/story.md: Ticket SHOP-214, What, How to test with numbered steps, Risk, and Rollout, instead of the bundled template's sections. The title follows the repo's format, SHOP-214: <what the customer can now do>.
+context:
+  scaffold_script: scaffold.sh

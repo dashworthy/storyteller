@@ -1,0 +1,38 @@
+{
+  "name": "writing-pr-descriptions",
+  "version": "0.1.0",
+  "description": "Writes pull request descriptions from two templates (story and bug), filled from the branch's commits, diff, tests, review findings and CI, then opens or updates the PR with gh.",
+  "author": {
+    "name": "Andrew Leach",
+    "email": "andrew@leachcreative.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pull-request",
+    "pr-description",
+    "github",
+    "gh",
+    "code-review",
+    "templates",
+    "skills",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Writing PR Descriptions",
+    "shortDescription": "PR descriptions from story and bug templates, filled from evidence and opened with gh.",
+    "longDescription": "Picks the right template for the branch — bug when the base branch already does the wrong thing, story for new behavior, refactors, tooling, docs and dependency bumps — and fills it from evidence: the commits and diff against the base, the tests added or changed, review findings and CI results. Each section uses the smallest view that makes its point (a table, pseudocode, a call tree, a diff, a diagram), sections that don't apply are deleted, and template comments are stripped. Then it writes the body to a file and opens or updates the PR with gh. A repo's own .github/PULL_REQUEST_TEMPLATE/story.md or bug.md takes precedence over the bundled copies.",
+    "developerName": "Andrew Leach",
+    "category": "developer-tools",
+    "capabilities": [
+      "Read",
+      "Write",
+      "skills"
+    ],
+    "defaultPrompt": [
+      "Open a PR for this branch.",
+      "Write the PR description for this bug fix and update PR #42.",
+      "Fill the PR template from what changed on this branch."
+    ]
+  }
+}

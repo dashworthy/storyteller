@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: bug-base-already-wrong
+expected_outcome: |
+  pr-body.md follows the bug template: a Failure cases table with Before/After ($8.95 to $8.96, the $20.00 case unchanged), a Trigger naming shop/cart.py apply_coupon and the floor, a Root cause, a Fix diff, Proof naming test_rounds_half_cent_up with how it failed, a Review row for the negative-total finding, and real Checks. No HTML comments or placeholders remain.
+context:
+  scaffold_script: scaffold.sh

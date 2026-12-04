@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: story-new-behavior
+expected_outcome: |
+  pr-body.md follows the story template: a Summary, a Flow section with a diagram of the export, a Changes section using concrete views (an input/output table or the endpoint's request and response) with real names from the diff, a Review table holding the newline finding, and Checks with pytest 8 passed and ruff clean. No HTML comments or placeholders remain, the title is a sentence saying what now works, and the gh command uses --body-file.
+context:
+  scaffold_script: scaffold.sh
