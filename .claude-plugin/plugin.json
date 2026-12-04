@@ -1,5 +1,5 @@
 {
-  "name": "writing-pr-descriptions",
+  "name": "storyteller",
   "version": "0.1.0",
   "description": "Writes pull request descriptions from two templates (story and bug), filled from the branch's commits, diff, tests, review findings and CI, then opens or updates the PR with gh.",
   "author": {

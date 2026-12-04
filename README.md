@@ -1,4 +1,4 @@
-# writing-pr-descriptions
+# storyteller
 
 A Claude Code plugin that writes pull request descriptions a reviewer can trust at a glance, then opens or updates the PR with `gh`.
 
@@ -13,14 +13,14 @@ A Claude Code plugin that writes pull request descriptions a reviewer can trust 
 ## Install (Claude Code)
 
 ```
-/plugin marketplace add dashworthy/writing-pr-descriptions
-/plugin install writing-pr-descriptions@writing-pr-descriptions
+/plugin marketplace add dashworthy/storyteller
+/plugin install storyteller@storyteller
 ```
 
 ## Use it
 
 ```
-/writing-pr-descriptions [PR number, base branch, or notes]
+/storyteller [PR number, base branch, or notes]
 ```
 
 Or just ask: "open a PR for this branch", "write the PR description", "update the description on #42". The `writing-pr-descriptions` skill triggers on its own.
@@ -68,7 +68,7 @@ In the Review table, **Verified** is Confirmed, Not reproduced or Suggestion, an
 
 The plugin ships two manifests over one shared `skills/` directory:
 
-- `.claude-plugin/plugin.json`: Claude Code (plus the `/writing-pr-descriptions` command).
+- `.claude-plugin/plugin.json`: Claude Code (plus the `/storyteller` command).
 - `.codex-plugin/plugin.json`: Codex (loads the same `skills/`).
 
 ## Evals
@@ -78,11 +78,11 @@ A behavioral eval suite lives in [`evals/`](evals/), run with `claude plugin eva
 ## Structure
 
 ```
-writing-pr-descriptions/
+storyteller/
 ├── .claude-plugin/plugin.json             # Claude Code manifest
 ├── .claude-plugin/marketplace.json        # Claude Code marketplace (this repo)
 ├── .codex-plugin/plugin.json              # Codex manifest (shares skills/)
-├── commands/writing-pr-descriptions.md    # /writing-pr-descriptions entry point (Claude Code)
+├── commands/storyteller.md                # /storyteller entry point (Claude Code)
 ├── skills/writing-pr-descriptions/
 │   ├── SKILL.md                           # the workflow (shared)
 │   └── templates/                         # story.md and bug.md
