@@ -1,6 +1,6 @@
 {
   "name": "storyteller",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Writes pull request descriptions from two templates (story and bug), filled from the branch's commits, diff, tests, review findings and CI, then opens or updates the PR with gh.",
   "author": {
     "name": "Andrew Leach"
