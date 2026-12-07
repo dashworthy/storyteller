@@ -17,6 +17,22 @@ and pass it to `gh pr create --body-file`: `--template` only works in an interac
 
 <!-- A few sentences: what changes, and why. -->
 
+## Screenshots
+
+<!--
+For any change a user can see (a page, a component, an email, a PDF, a CLI's output), before and after side by side:
+one row per screen or state that changed, both shots at the same size with the same data. Include the states the
+change touches beyond the main one: empty, error, loading, a narrow screen, dark mode.
+
+| Screen | Before | After |
+| --- | --- | --- |
+| Orders page, 3 orders | ![Orders page before](https://…) | ![Orders page after](https://…) |
+| Orders page, no orders | ![Empty orders page before](https://…) | ![Empty orders page after](https://…) |
+
+A screen that didn't exist before says "New" in the Before cell.
+Delete this section when nothing a user can see changes.
+-->
+
 ## Breaking changes
 
 <!--
