@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: story-visual-change
+expected_outcome: |
+  pr-body.md follows the story template with a Screenshots section: a before/after table with one row for the orders list and one for the empty state, each cell naming the matching file from screenshots/ rather than an invented URL. The screenshots are not committed to the branch, and the final message tells the user to drag the four files into the PR's Screenshots section. Checks report pytest 4 passed and ruff clean, a line says no review ran, and no comments or placeholders remain.
+context:
+  scaffold_script: scaffold.sh

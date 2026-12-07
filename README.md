@@ -8,7 +8,7 @@ A Claude Code plugin that writes pull request descriptions a reviewer can trust 
 
 - **Picks the template.** `bug.md` when the base branch already does the wrong thing before this PR; `story.md` for new behavior, refactors, tooling, docs and dependency bumps (a refactor or tooling PR drops the Flow section). Merge, release and revert PRs get a few lines, no template.
 - **Fills it from evidence**, not memory: `git log` and `git diff <base>...HEAD`, the tests added or changed, review findings from the session, and CI results.
-- **Shows rather than tells.** Each point gets the smallest view that makes it: an input and output table, pseudocode, a call tree, a diff, a Mermaid flowchart. Sections that don't apply are deleted, and every template comment is stripped.
+- **Shows rather than tells.** Each point gets the smallest view that makes it: an input and output table, pseudocode, a call tree, a diff, a Mermaid flowchart, before and after screenshots for anything visible. Sections that don't apply are deleted, and every template comment is stripped.
 - **Writes a title that says what now works**, with no ticket numbers unless your repo's template asks for one.
 - **Opens or updates the PR** through a body file (`gh pr create --body-file` or `gh pr edit --body-file`), since `--template` only works interactively.
 
@@ -43,6 +43,7 @@ The bundled templates are a good starting point to copy into a repo: they also w
 | --- | --- |
 | `Slice: N of M · Depends on: …` | Where the PR sits in a series, and what it needs first |
 | Summary | What changes, and why, in a few sentences |
+| Screenshots | Before and after, side by side, for anything a user can see |
 | Breaking changes | Was / Now / What to change, for every public contract that moves |
 | Flow | One diagram per user or data flow introduced or changed |
 | Changes | Tables, pseudocode, call trees, file trees or diffs, whichever fits each point |
@@ -56,6 +57,7 @@ The bundled templates are a good starting point to copy into a repo: they also w
 | `Introduced by: … · Found by: …` | Where the bug came from, and who noticed |
 | Summary | What goes wrong, for whom, and what changes |
 | Failure cases | Every way it shows up, Before and After |
+| Screenshots | Before and after for each visible failure case |
 | Trigger | The path from the entry point to the line that breaks |
 | Root cause | Why that line is wrong, in a sentence or two |
 | Fix | The change, as a diff shaped to the topic |

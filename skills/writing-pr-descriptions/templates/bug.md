@@ -39,6 +39,19 @@ Give a case its own ### heading and numbered steps only when a row can't hold it
 | --- | --- | --- | --- |
 | 1 | | | |
 
+## Screenshots
+
+<!--
+For any bug a user can see (a page, a component, an email, a PDF, a CLI's output), before and after side by side for
+each visible failure case, both shots at the same size with the same data. Number the rows to match the failure cases.
+
+| # | Before | After |
+| --- | --- | --- |
+| 1 | ![Cart total before](https://…) | ![Cart total after](https://…) |
+
+Delete this section when the bug shows nothing on screen.
+-->
+
 ## Trigger
 
 <!--
