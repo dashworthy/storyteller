@@ -18,6 +18,7 @@ Then collect:
 - `git log --oneline <base>..HEAD` and `git diff --stat <base>...HEAD`, then the full `git diff <base>...HEAD` for the files that matter. The three-dot diff shows only what this branch did, not what landed on the base since.
 - The tests added or changed on the branch, by file and test name. They are the proof for a bug and the behavior table for a story.
 - Review findings from this session (a code review, a security review, a reviewer's comments), including the ones that were not applied.
+- Before and after screenshots, when the PR changes anything a user can see (a page, a component, an email, a PDF, a CLI's output). Use the ones the user gave or that were taken in this session; otherwise run the app on the base branch and on this branch and capture the same screen at the same size with the same data. Include the states the change touches (empty, error, a narrow screen), and for a bug, each visible failure case.
 - CI and local check results: `gh pr checks <n>` when a PR exists, plus any test, lint or static-analysis runs in this session. Report only results you saw. A check that hasn't run stays unchecked with "not run".
 
 ## 2. Pick the template
@@ -46,8 +47,9 @@ Copy the template, then go section by section:
 - **Follow each section's `<!-- -->` guidance**, then delete the comment. The finished body has no `<!--` left in it.
 - **Pick the smallest view that makes each point**: an input and output table for behavior, a request and response for an API, pseudocode for logic, a call tree for control flow, a shallow file tree for a broad refactor, a diff shaped to the topic for a change to an existing shape, a Mermaid flowchart for a user or data flow. Place each view next to the one or two sentences it supports. One good table beats three paragraphs.
 - **Use real names from the diff**: file paths, function names, test names, commit hashes. Never leave the template's example content (checkout, CSV export, coupons) unless that is what the PR actually changed.
-- **Delete sections that don't apply**, heading and all: Breaking changes when nothing breaks, Flow for a refactor or tooling PR, a header field with nothing to say. An empty section with "N/A" costs the reader more than a missing one.
+- **Delete sections that don't apply**, heading and all: Breaking changes when nothing breaks, Flow for a refactor or tooling PR, Screenshots when nothing visible changes, a header field with nothing to say. An empty section with "N/A" costs the reader more than a missing one.
 - **Header line**: in story.md, keep `**Slice:** N of M` only when the PR is one of a planned series, and `**Depends on:**` only when it needs another PR or branch first; delete the line when neither applies. In bug.md, fill `**Introduced by:**` from `git log -S` or `git blame` on the broken line when you can find it, else "unknown", and `**Found by:**` from what the session shows.
+- **Screenshots**: `gh` can't upload images. Embed image URLs the user gave you. For screenshots you have only as files, put each file's name in its cell and tell the user, in your final message, to drag those files into the PR's Screenshots section on GitHub. Don't commit screenshots to the branch just to host them. When a visible change has no screenshots and you couldn't take them, keep the section with one line naming the screens that need them, and say so in your final message.
 - **Review table**: one row per finding, in the order the reviews ran, with Verified as **Confirmed** (name the test that failed first), **Not reproduced**, or **Suggestion**, and Outcome as **Fixed** (commit), **Applied**, **Declined** (with the reason), **Follow-up**, or **Not applied**. If no review ran, replace the table with one line saying so.
 - **Checks**: replace the placeholders with the project's real commands (from its CI config, `package.json`, `composer.json`, `Makefile`, `pyproject.toml` and so on) and the results you saw. Tick only what passed.
 
@@ -75,4 +77,4 @@ gh pr edit <n> --body-file "$body"                  # add --title "..." only if 
 
 If the user asked only for the description ("write", "draft", "don't open it yet"), write the body to a file, show the `gh` command, and stop there. Opening a PR is visible to the whole team, so do it only when they asked for the PR itself.
 
-Finish by giving the PR URL (or the body file's path) and naming the template you used and why, in one line.
+Finish by giving the PR URL (or the body file's path) and naming the template you used and why, in one line. If screenshots still need attaching, list their file paths after it.
